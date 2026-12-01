@@ -1,0 +1,12 @@
+# CMake and compiler output
+/build/
+/cmake-build-*/
+
+# Local runtime and test logs
+*.log
+
+# macOS Finder metadata
+.DS_Store
+
+# Assignment handout kept locally for reference
+/OOPs_Assignment_(Vectorforge) (1).pdf
